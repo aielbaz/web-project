@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Hub - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-mortarboard-fill me-2"></i>Course Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" aria-current="page"><i class="bi bi-house me-1"></i>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="schedule.html"><i class="bi bi-calendar3 me-1"></i>Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register.html"><i class="bi bi-pencil-square me-1"></i>Register</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tasks.html"><i class="bi bi-check2-square me-1"></i>My Tasks</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="quiz.html"><i class="bi bi-question-circle me-1"></i>Quiz</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-primary bg-gradient text-white py-5">
+    <div class="container py-5">
+      <div class="col-lg-8">
+        <span id="greeting" class="badge text-bg-light rounded-pill fs-6 fw-normal mb-3"></span>
+        <h1 class="display-4 fw-bold">Learn the web, one page at a time.</h1>
+        <p class="fs-5 mb-4">Course Hub is the home of the <em>Introduction to Web Development</em> course: check the
+          schedule, join the workshop, and keep track of your tasks.</p>
+        <a href="schedule.html" class="btn btn-light btn-lg px-4 me-2">View schedule</a>
+        <a href="register.html" class="btn btn-outline-light btn-lg px-4">Join workshop</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <span class="d-inline-flex lh-1 rounded-circle bg-info-subtle text-info p-3 mb-3 fs-3">
+              <i class="bi bi-calendar3"></i></span>
+            <h3 class="h5">Schedule</h3>
+            <p class="text-body-secondary">All lectures and labs for the semester in one table.</p>
+            <a href="schedule.html" class="stretched-link">See the plan</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <span class="d-inline-flex lh-1 rounded-circle bg-success-subtle text-success p-3 mb-3 fs-3">
+              <i class="bi bi-pencil-square"></i></span>
+            <h3 class="h5">Register</h3>
+            <p class="text-body-secondary">Sign up for the workshop with a simple form.</p>
+            <a href="register.html" class="stretched-link">Open the form</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <span class="d-inline-flex lh-1 rounded-circle bg-warning-subtle text-warning p-3 mb-3 fs-3">
+              <i class="bi bi-check2-square"></i></span>
+            <h3 class="h5">My Tasks</h3>
+            <p class="text-body-secondary">Plan your study tasks and tick them off as you go.</p>
+            <a href="tasks.html" class="stretched-link">Start planning</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <h2 class="h3 mb-4">What the course covers</h2>
+        <ol class="list-group list-group-numbered shadow-sm">
+          <li class="list-group-item d-flex justify-content-between align-items-start">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">HTML</div>Structure and content of a page
+            </div>
+            <span class="badge text-bg-danger rounded-pill">Weeks 1-5</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">CSS</div>Presentation, box model and Flexbox
+            </div>
+            <span class="badge text-bg-primary rounded-pill">Weeks 6-8</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start">
+            <div class="ms-2 me-auto">
+              <div class="fw-bold">JavaScript</div>Behavior, the DOM and events
+            </div>
+            <span class="badge text-bg-warning rounded-pill">Weeks 9-11</span>
+          </li>
+        </ol>
+      </div>
+      <div class="col-lg-5">
+        <h2 class="h3 mb-4">Course information</h2>
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <dl class="row mb-0">
+              <dt class="col-5 mb-2">Course code</dt>
+              <dd class="col-7 mb-2">CS04</dd>
+              <dt class="col-5 mb-2">Instructor</dt>
+              <dd class="col-7 mb-2">Dr. Example Name</dd>
+              <dt class="col-5">Office hours</dt>
+              <dd class="col-7 mb-0">Sun &amp; Tue, 10:00 - 12:00</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-4 mt-auto">
+    <small>&copy; 2026 Course Hub &middot; CS04 Web Development Project</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

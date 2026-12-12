@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Hub - Schedule</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-mortarboard-fill me-2"></i>Course Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="bi bi-house me-1"></i>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="schedule.html" aria-current="page">
+              <i class="bi bi-calendar3 me-1"></i>Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register.html"><i class="bi bi-pencil-square me-1"></i>Register</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tasks.html"><i class="bi bi-check2-square me-1"></i>My Tasks</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="quiz.html"><i class="bi bi-question-circle me-1"></i>Quiz</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-primary bg-gradient text-white py-5">
+    <div class="container py-3">
+      <span id="greeting" class="badge text-bg-light rounded-pill fs-6 fw-normal mb-3"></span>
+      <h1 class="display-5 fw-bold">Weekly Schedule</h1>
+      <p class="lead mb-0">Lectures in Hall A, labs in the computer lab.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div class="card border-0 shadow-sm overflow-hidden mb-5">
+      <div class="card-header bg-body fw-bold py-3">Semester plan</div>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle mb-0">
+          <thead class="table-dark">
+            <tr>
+              <th>Week</th>
+              <th>Topic</th>
+              <th>Type</th>
+              <th>Day</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-bold">1</td>
+              <td>Introduction to Web Development</td>
+              <td><span class="badge text-bg-primary">Lecture</span></td>
+              <td>Sunday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">2</td>
+              <td>How the Web Works</td>
+              <td><span class="badge text-bg-primary">Lecture</span></td>
+              <td>Sunday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">3-4</td>
+              <td>HTML Elements</td>
+              <td><span class="badge text-bg-success">Lecture + Lab</span></td>
+              <td>Sunday, Tuesday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">5</td>
+              <td>Forms</td>
+              <td><span class="badge text-bg-warning">Lab</span></td>
+              <td>Tuesday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">6-8</td>
+              <td>CSS, Box Model and Flexbox</td>
+              <td><span class="badge text-bg-success">Lecture + Lab</span></td>
+              <td>Sunday, Tuesday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">9-11</td>
+              <td>JavaScript, DOM and Events</td>
+              <td><span class="badge text-bg-success">Lecture + Lab</span></td>
+              <td>Sunday, Tuesday</td>
+            </tr>
+            <tr>
+              <td class="fw-bold">12</td>
+              <td colspan="3">Project presentations</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2 class="h3 mb-4">Grading</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <p class="display-5 fw-bold text-primary mb-1">20%</p>
+            <p class="text-body-secondary mb-0">Labs</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <p class="display-5 fw-bold text-success mb-1">30%</p>
+            <p class="text-body-secondary mb-0">Project</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <p class="display-5 fw-bold text-danger mb-1">50%</p>
+            <p class="text-body-secondary mb-0">Final exam</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h2 class="h3 mt-5 mb-4">Final grade calculator</h2>
+    <div class="card border-0 shadow-sm">
+      <div class="card-body">
+        <p class="text-body-secondary">Enter your marks (out of 100) to see your weighted final grade.</p>
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <label for="labMark" class="form-label">Labs (20%)</label>
+            <input type="number" class="form-control" id="labMark" min="0" max="100">
+          </div>
+          <div class="col-md-4">
+            <label for="projectMark" class="form-label">Project (30%)</label>
+            <input type="number" class="form-control" id="projectMark" min="0" max="100">
+          </div>
+          <div class="col-md-4">
+            <label for="examMark" class="form-label">Final exam (50%)</label>
+            <input type="number" class="form-control" id="examMark" min="0" max="100">
+          </div>
+        </div>
+        <button class="btn btn-primary px-4" id="calcBtn" type="button">Calculate</button>
+        <div id="result" class="mt-4"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light text-center py-4 mt-auto">
+    <small>&copy; 2026 Course Hub &middot; CS04 Web Development Project</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/schedule.js"></script>
+</body>
+
+</html>

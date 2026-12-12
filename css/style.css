@@ -1,0 +1,57 @@
+:root {
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-primary: #0f766e;
+  --bs-primary-rgb: 15, 118, 110;
+  --bs-link-color-rgb: 15, 118, 110;
+  --bs-link-hover-color-rgb: 17, 94, 89;
+}
+
+.btn-primary {
+  --bs-btn-bg: #0f766e;
+  --bs-btn-border-color: #0f766e;
+  --bs-btn-hover-bg: #115e59;
+  --bs-btn-hover-border-color: #115e59;
+  --bs-btn-active-bg: #115e59;
+  --bs-btn-active-border-color: #115e59;
+  --bs-btn-disabled-bg: #0f766e;
+  --bs-btn-disabled-border-color: #0f766e;
+}
+
+.form-check-input:checked {
+  background-color: #0f766e;
+  border-color: #0f766e;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 0.25rem rgba(15, 118, 110, 0.25);
+}
+
+:root {
+  --bs-border-radius: 0.75rem;
+  --bs-border-radius-sm: 0.5rem;
+  --bs-border-radius-lg: 1rem;
+}
+
+.btn {
+  --bs-btn-border-radius: var(--bs-border-radius-pill);
+}
+
+.card {
+  --bs-card-border-radius: 1rem;
+  --bs-card-inner-border-radius: 1rem;
+  --bs-card-spacer-y: 1.75rem;
+  --bs-card-spacer-x: 1.75rem;
+  --bs-card-cap-padding-y: 1rem;
+  --bs-card-cap-padding-x: 1.75rem;
+}
+
+.list-group {
+  --bs-list-group-item-padding-y: 1rem;
+  --bs-list-group-item-padding-x: 1.25rem;
+}
+
+.navbar {
+  --bs-navbar-padding-y: 1rem;
+}
